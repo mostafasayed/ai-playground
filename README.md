@@ -1,2 +1,2 @@
 # ai-playground
-Practical AI engineering playground for experimenting with LLM APIs, streaming responses, structured outputs, retries, token tracking, and production-ready AI service patterns.
+A hands-on playground for learning how to build reliable AI/LLM APIs with FastAPI, structured outputs, streaming, retries, and observability basics.
